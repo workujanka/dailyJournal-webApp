@@ -1,0 +1,27 @@
+Our Project Roadmap
+
+Done...1. Permanent Storage (Database)
+Persistence. Making sure all these posts, likes, and comments stay saved when you refresh Chrome.
+
+Done 2. State Management: Update the Post model to hold a list of strings (comments) and a boolean (isLiked).
+
+3. AI Transcription:
+
+We will connect your voice notes to an API (like OpenAI Whisper or Google Speech-to-Text). This will take the audio and automatically type out the text inside the aiSummary field.
+
+Done 4. Advanced Emoji Picker:
+
+Expand the simple emoji bar into a full searchable panel so you have access to the thousands of emojis available on the web.
+
+Done. 5. Audio Player UI:
+audio...no recorded preview...add this.
+Instead of just a "Play" button, we will add a "Seek Bar" (Progress bar) so you can see how long the recording is and skip to specific parts.
+
+
+done 6. Edit is not functional...done
+
+Done 7. the posts have likes and comment place holder. done
+Done. 8. upload all types of files.
+
+// Done 9. add title for record, upload file, and emoji. 
+Done 10. the image uploader doesnot work for other files like ppoint , word, ...
